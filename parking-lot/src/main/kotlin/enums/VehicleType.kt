@@ -1,4 +1,4 @@
-package org.parkingLot.vehicle
+package org.parkingLot.enums
 
 enum class VehicleType {
     TWO_WHEELER,
