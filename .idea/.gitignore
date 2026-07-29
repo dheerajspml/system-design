@@ -1,0 +1,13 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Maven build output
+target/
+
+# Kotlin / Gradle local files
+.kotlin/
+.gradle/
+
+# macOS
+.DS_Store
